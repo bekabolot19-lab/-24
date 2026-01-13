@@ -1,0 +1,42 @@
+body {
+  text-align: center;
+  margin-top: 50px;
+  font-family: Arial, sans-serif;
+}
+
+#btn {
+  padding: 10px 20px;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+/* Цветок */
+#flower {
+  width: 120px;
+  height: 120px;
+  margin: 40px auto;
+  border-radius: 50%;
+  background: radial-gradient(circle, #ffccff, purple);
+
+  opacity: 0;
+  transform: scale(0.3);
+  transition: all 1.2s ease;
+}
+
+/* 🌱 Рождение */
+#flower.born {
+  opacity: 1;
+  transform: scale(1);
+}
+
+/* 🌸 Расцвет */
+#flower.bloom {
+  transform: scale(1.3);
+  box-shadow: 0 0 30px purple;
+}
+
+/* 💀 Умирание */
+#flower.die {
+  opacity: 0;
+  transform: scale(0);
+}
